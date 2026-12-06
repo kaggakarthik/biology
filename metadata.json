@@ -1,0 +1,6 @@
+{
+  "name": "EcoGrow – Smart Biodegradable Pot Design & Fabrication System",
+  "description": "Engineering platform for designing, fabricating, testing, and evaluating biodegradable seedling pots crafted from waste paper and natural fibres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
